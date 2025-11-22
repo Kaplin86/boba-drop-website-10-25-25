@@ -4,7 +4,13 @@ img {
 
 body {
     text-align: center;
-    font-family: 'Arial';
+    font-family: 'Shadows Into Light';
     background: thistle;
     color: blueviolet;
+}
+
+.shadows-into-light-regular {
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-style: normal;
 }
